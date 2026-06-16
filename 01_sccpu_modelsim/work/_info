@@ -1,0 +1,255 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Lenovo/Desktop/54/01_sccpu_modelsim
+T_opt
+!s110 1781604150
+Ve=NNDL1PKz::U2nM_^DIV1
+04 11 4 work sc_final_tb fast 0
+=1-2c9811764ea7-6a311f33-a9-18f1c
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.5;63
+valu
+Z2 !s110 1781604143
+!i10b 1
+!s100 E464W0:8`gV01j;mZQ>C01
+I7^1;[bTE4GPZ]<Vk_aG6V0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1779664467
+8alu.v
+Falu.v
+L0 8
+Z5 OL;L;10.5;63
+r1
+!s85 0
+31
+Z6 !s108 1781604143.000000
+Z7 !s107 tb/sc_final_tb.v|SCCPU.v|sccomp.v|RF.v|PC.v|NPC.v|im.v|EXT.v|dm.v|ctrl.v|alu.v|ctrl_encode_def.v|
+Z8 !s90 -reportprogress|300|ctrl_encode_def.v|alu.v|ctrl.v|dm.v|EXT.v|im.v|NPC.v|PC.v|RF.v|sccomp.v|SCCPU.v|tb/sc_final_tb.v|
+!i113 0
+Z9 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vctrl
+R2
+!i10b 1
+!s100 6RCH=?mTgR^Bf?Fma1f7W0
+INacnhz>;<I:N:l9UUQW<b0
+R3
+R0
+R4
+8ctrl.v
+Fctrl.v
+L0 7
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+vdm
+R2
+!i10b 1
+!s100 PJVbi5[EjlI8D;U?UbGP>0
+IA[@K>gDeL<T`G43zP0_992
+R3
+R0
+R4
+8dm.v
+Fdm.v
+L0 3
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+vEXT
+R2
+!i10b 1
+!s100 m3fccVgYeTT]PC@WN1VKj0
+IQ^7D[bza_m^ejgRjgWGBi3
+R3
+R0
+R4
+8EXT.v
+FEXT.v
+L0 8
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+n@e@x@t
+vim
+R2
+!i10b 1
+!s100 6a1:@3Mb2S<RRbECbC;M]0
+I5H5`P`P:VZ@^FXDE=NAN50
+R3
+R0
+R4
+8im.v
+Fim.v
+L0 2
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+vNPC
+R2
+!i10b 1
+!s100 K66=4Z1<ANl9nU8Y?Kg6n3
+INL0aEUH7Z@YPYUXZlUe9B1
+R3
+R0
+R4
+8NPC.v
+FNPC.v
+L0 7
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+n@n@p@c
+vPC
+R2
+!i10b 1
+!s100 FmXY<@Gec;BE6J32ckJ::1
+IAK7DI=gPln8eJ?=]C[NzF3
+R3
+R0
+R4
+8PC.v
+FPC.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+n@p@c
+vRF
+R2
+!i10b 1
+!s100 o0o0aEm=QSMP?YE<4z@I10
+IJSVbMCgg4n;5NXhk5mhX40
+R3
+R0
+R4
+8RF.v
+FRF.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+n@r@f
+vsc_final_tb
+R2
+!i10b 1
+!s100 FYYLLQUiWo:766^DD_Z9J2
+IjciBGlIU0M8JG@eS[I66F2
+R3
+R0
+R4
+8tb/sc_final_tb.v
+Ftb/sc_final_tb.v
+L0 3
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+vsccomp
+R2
+!i10b 1
+!s100 EY[QIeBWOCIgkFaf4Koee2
+IUUniDWhm:<@_Io^I5^D;40
+R3
+R0
+R4
+8sccomp.v
+Fsccomp.v
+L0 2
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+vSCCPU
+R2
+!i10b 1
+!s100 e:TFOaQ9BTR<AD9kcD[<81
+IDM73e`Cm;Q1FL2X82jj2G1
+R3
+R0
+R4
+8SCCPU.v
+FSCCPU.v
+L0 2
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+n@s@c@c@p@u

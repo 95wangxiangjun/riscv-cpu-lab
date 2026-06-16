@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Mon May 25 08:09:18 2026
+# Process ID: 54280
+# Current directory: C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr/project_1sccpu_fpga_30instr.runs/synth_1
+# Command line: vivado.exe -log RVSCCPUSOC_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RVSCCPUSOC_Top.tcl
+# Log file: C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr/project_1sccpu_fpga_30instr.runs/synth_1/RVSCCPUSOC_Top.vds
+# Journal file: C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr/project_1sccpu_fpga_30instr.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source RVSCCPUSOC_Top.tcl -notrace

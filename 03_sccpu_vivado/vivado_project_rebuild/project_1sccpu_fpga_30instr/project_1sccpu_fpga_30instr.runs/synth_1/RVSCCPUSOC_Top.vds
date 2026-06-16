@@ -1,0 +1,608 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Mon May 25 08:09:18 2026
+# Process ID: 54280
+# Current directory: C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr/project_1sccpu_fpga_30instr.runs/synth_1
+# Command line: vivado.exe -log RVSCCPUSOC_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RVSCCPUSOC_Top.tcl
+# Log file: C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr/project_1sccpu_fpga_30instr.runs/synth_1/RVSCCPUSOC_Top.vds
+# Journal file: C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr/project_1sccpu_fpga_30instr.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source RVSCCPUSOC_Top.tcl -notrace
+Command: synth_design -top RVSCCPUSOC_Top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 48920 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 344.105 ; gain = 100.906
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'RVSCCPUSOC_Top' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/RVSCCPU_Top.v:3]
+INFO: [Synth 8-638] synthesizing module 'clk_div' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/clk_div.v:21]
+INFO: [Synth 8-256] done synthesizing module 'clk_div' (1#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/clk_div.v:21]
+INFO: [Synth 8-638] synthesizing module 'SCCPU' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/SCCPU.v:2]
+INFO: [Synth 8-638] synthesizing module 'ctrl' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/ctrl.v:7]
+INFO: [Synth 8-256] done synthesizing module 'ctrl' (2#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/ctrl.v:7]
+INFO: [Synth 8-638] synthesizing module 'PC' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/PC.v:1]
+INFO: [Synth 8-256] done synthesizing module 'PC' (3#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/PC.v:1]
+INFO: [Synth 8-638] synthesizing module 'NPC' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/NPC.v:7]
+INFO: [Synth 8-256] done synthesizing module 'NPC' (4#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/NPC.v:7]
+INFO: [Synth 8-638] synthesizing module 'EXT' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/EXT.v:8]
+INFO: [Synth 8-256] done synthesizing module 'EXT' (5#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/EXT.v:8]
+INFO: [Synth 8-638] synthesizing module 'RF' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/RF.v:1]
+WARNING: [Synth 8-5788] Register rf_reg[0] in module RF is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/RF.v:17]
+INFO: [Synth 8-256] done synthesizing module 'RF' (6#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/RF.v:1]
+INFO: [Synth 8-638] synthesizing module 'alu' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/alu.v:8]
+INFO: [Synth 8-256] done synthesizing module 'alu' (7#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/alu.v:8]
+INFO: [Synth 8-256] done synthesizing module 'SCCPU' (8#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/SCCPU.v:2]
+INFO: [Synth 8-638] synthesizing module 'imem' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/imem.v:3]
+INFO: [Synth 8-5534] Detected attribute (* rom_style = "block" *) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/imem.v:12]
+INFO: [Synth 8-256] done synthesizing module 'imem' (9#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/imem.v:3]
+INFO: [Synth 8-638] synthesizing module 'dm' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/dm.v:3]
+INFO: [Synth 8-256] done synthesizing module 'dm' (10#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/dm.v:3]
+INFO: [Synth 8-638] synthesizing module 'MIO_BUS' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/MIO_BUS.v:24]
+INFO: [Synth 8-256] done synthesizing module 'MIO_BUS' (11#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/MIO_BUS.v:24]
+INFO: [Synth 8-638] synthesizing module 'Multi_CH32' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/Multi_CH32.v:23]
+INFO: [Synth 8-256] done synthesizing module 'Multi_CH32' (12#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/Multi_CH32.v:23]
+INFO: [Synth 8-638] synthesizing module 'seg7x16' [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/seg7x16.v:21]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/seg7x16.v:87]
+INFO: [Synth 8-256] done synthesizing module 'seg7x16' (13#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/seg7x16.v:21]
+INFO: [Synth 8-256] done synthesizing module 'RVSCCPUSOC_Top' (14#1) [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/RVSCCPU_Top.v:3]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[31]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[30]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[29]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[28]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[27]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[26]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[25]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[24]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[23]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[22]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[21]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[20]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[19]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[18]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[17]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[16]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[15]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[14]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[13]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[12]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[11]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[10]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[9]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[1]
+WARNING: [Synth 8-3331] design dm has unconnected port addr[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 395.777 ; gain = 152.578
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 395.777 ; gain = 152.578
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/constraints/Nexys4DDR_CPU.xdc]
+Finished Parsing XDC File [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/constraints/Nexys4DDR_CPU.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/constraints/Nexys4DDR_CPU.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/RVSCCPUSOC_Top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/RVSCCPUSOC_Top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 757.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:19 . Memory (MB): peak = 757.953 ; gain = 514.754
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:19 . Memory (MB): peak = 757.953 ; gain = 514.754
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:19 . Memory (MB): peak = 757.953 ; gain = 514.754
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6014] Unused sequential element clkdiv_reg was removed.  [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/clk_div.v:32]
+INFO: [Synth 8-5544] ROM "NPCOp1" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "WDSel0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "rf_reg[31]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[30]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[29]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[28]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[27]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[26]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[25]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[24]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[23]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[22]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[21]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[20]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[19]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[18]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[17]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[16]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[15]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[14]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[13]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[12]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[11]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[10]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[9]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[8]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[7]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[6]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[5]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[4]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[3]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[2]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[1]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rf_reg[0]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5547] Trying to map ROM "ROM" into Block RAM due to explicit "ram_style" or "rom_style" specification
+INFO: [Synth 8-5546] ROM "o_seg_r" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/seg7x16.v:34]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:20 . Memory (MB): peak = 757.953 ; gain = 514.754
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 5     
+	   3 Input     32 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 35    
+	                8 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
++---Muxes : 
+	   5 Input     32 Bit        Muxes := 1     
+	   2 Input     32 Bit        Muxes := 7     
+	   4 Input     32 Bit        Muxes := 1     
+	   3 Input     32 Bit        Muxes := 3     
+	  11 Input     32 Bit        Muxes := 1     
+	   8 Input      8 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+	   3 Input      7 Bit        Muxes := 1     
+	   7 Input      6 Bit        Muxes := 1     
+	  17 Input      5 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 37    
+	   3 Input      1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module RVSCCPUSOC_Top 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      5 Bit        Muxes := 1     
+Module clk_div 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module ctrl 
+Detailed RTL Component Info : 
++---Muxes : 
+	   7 Input      6 Bit        Muxes := 1     
+	  17 Input      5 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module PC 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module NPC 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 3     
++---Muxes : 
+	   5 Input     32 Bit        Muxes := 1     
+Module RF 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 32    
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 32    
+Module alu 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   3 Input     32 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module SCCPU 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+	   4 Input     32 Bit        Muxes := 1     
+Module MIO_BUS 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 3     
+	   3 Input     32 Bit        Muxes := 3     
+	   2 Input      7 Bit        Muxes := 1     
+	   3 Input      7 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+	   3 Input      1 Bit        Muxes := 2     
+Module Multi_CH32 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	  11 Input     32 Bit        Muxes := 1     
+Module seg7x16 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
++---Muxes : 
+	   8 Input      8 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5547] Trying to map ROM "p_0_out" into Block RAM due to explicit "ram_style" or "rom_style" specification
+WARNING: [Synth 8-6014] Unused sequential element U_CLKDIV/clkdiv_reg was removed.  [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/clk_div.v:32]
+WARNING: [Synth 8-6014] Unused sequential element U_7SEG/cnt_reg was removed.  [C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/source/FPGATop/seg7x16.v:34]
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\U_7SEG/o_seg_r_reg[7] )
+WARNING: [Synth 8-3332] Sequential element (U_CLKDIV/clkdiv_reg[26]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_CLKDIV/clkdiv_reg[27]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_CLKDIV/clkdiv_reg[28]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_CLKDIV/clkdiv_reg[29]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_CLKDIV/clkdiv_reg[30]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_CLKDIV/clkdiv_reg[31]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[31]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[30]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[29]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[28]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[27]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[26]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[25]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[24]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[23]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[22]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[21]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[20]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[19]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[18]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[17]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[16]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[15]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[14]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[13]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[12]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[11]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[10]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[9]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[8]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[7]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[6]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[5]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[4]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[3]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[2]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[1]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_Multi/disp_data_reg[0]) is unused and will be removed from module RVSCCPUSOC_Top.
+WARNING: [Synth 8-3332] Sequential element (U_7SEG/o_seg_r_reg[7]) is unused and will be removed from module RVSCCPUSOC_Top.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][28] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][24] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][20] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][29] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][25] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][21] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][17] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][30] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][26] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][22] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][18] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][27] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][23] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][19] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (U_SCCPU/U_RF/\rf_reg[0][3] )
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][31]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][30]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][29]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][28]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][27]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][26]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][25]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][24]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][23]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][22]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][21]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][20]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][19]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][18]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][17]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][16]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][15]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][14]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][13]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][12]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][11]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][10]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][9]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][8]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][7]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][6]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][5]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][4]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][3]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][2]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][1]) is unused and will be removed from module RF.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[0][0]) is unused and will be removed from module RF.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:25 ; elapsed = 00:01:34 . Memory (MB): peak = 757.953 ; gain = 514.754
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM:
++---------------+------------+---------------+----------------+
+|Module Name    | RTL Object | Depth x Width | Implemented As | 
++---------------+------------+---------------+----------------+
+|imem           | p_0_out    | 128x32        | LUT            | 
+|RVSCCPUSOC_Top | p_0_out    | 128x32        | LUT            | 
++---------------+------------+---------------+----------------+
+
+
+Distributed RAM: Preliminary Mapping  Report (see note below)
++---------------+---------------+-----------+----------------------+------------------+
+|Module Name    | RTL Object    | Inference | Size (Depth x Width) | Primitives       | 
++---------------+---------------+-----------+----------------------+------------------+
+|RVSCCPUSOC_Top | U_DM/dmem_reg | Implied   | 128 x 32             | RAM128X1S x 32   | 
++---------------+---------------+-----------+----------------------+------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:31 ; elapsed = 00:01:40 . Memory (MB): peak = 771.738 ; gain = 528.539
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:48 ; elapsed = 00:01:58 . Memory (MB): peak = 784.254 ; gain = 541.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping  Report
++---------------+---------------+-----------+----------------------+------------------+
+|Module Name    | RTL Object    | Inference | Size (Depth x Width) | Primitives       | 
++---------------+---------------+-----------+----------------------+------------------+
+|RVSCCPUSOC_Top | U_DM/dmem_reg | Implied   | 128 x 32             | RAM128X1S x 32   | 
++---------------+---------------+-----------+----------------------+------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:56 ; elapsed = 00:02:07 . Memory (MB): peak = 851.242 ; gain = 608.043
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:57 ; elapsed = 00:02:08 . Memory (MB): peak = 851.242 ; gain = 608.043
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:57 ; elapsed = 00:02:08 . Memory (MB): peak = 851.242 ; gain = 608.043
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:58 ; elapsed = 00:02:08 . Memory (MB): peak = 851.242 ; gain = 608.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:58 ; elapsed = 00:02:08 . Memory (MB): peak = 851.242 ; gain = 608.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:58 ; elapsed = 00:02:08 . Memory (MB): peak = 851.242 ; gain = 608.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:58 ; elapsed = 00:02:08 . Memory (MB): peak = 851.242 ; gain = 608.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     2|
+|2     |CARRY4    |    78|
+|3     |LUT1      |    15|
+|4     |LUT2      |   160|
+|5     |LUT3      |    71|
+|6     |LUT4      |   250|
+|7     |LUT5      |   243|
+|8     |LUT6      |  1084|
+|9     |MUXF7     |   272|
+|10    |MUXF8     |    64|
+|11    |RAM128X1S |    32|
+|12    |FDCE      |  1100|
+|13    |FDPE      |     7|
+|14    |IBUF      |    18|
+|15    |OBUF      |    16|
++------+----------+------+
+
+Report Instance Areas: 
++------+-----------+--------+------+
+|      |Instance   |Module  |Cells |
++------+-----------+--------+------+
+|1     |top        |        |  3412|
+|2     |  U_7SEG   |seg7x16 |    93|
+|3     |  U_CLKDIV |clk_div |    35|
+|4     |  U_DM     |dm      |    32|
+|5     |  U_SCCPU  |SCCPU   |  3216|
+|6     |    U_EXT  |EXT     |     1|
+|7     |    U_PC   |PC      |   855|
+|8     |    U_RF   |RF      |  2329|
++------+-----------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:58 ; elapsed = 00:02:09 . Memory (MB): peak = 851.242 ; gain = 608.043
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 75 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:48 ; elapsed = 00:02:01 . Memory (MB): peak = 851.242 ; gain = 245.867
+Synthesis Optimization Complete : Time (s): cpu = 00:01:58 ; elapsed = 00:02:09 . Memory (MB): peak = 851.242 ; gain = 608.043
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 464 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 32 instances were transformed.
+  RAM128X1S => RAM128X1S (MUXF7, RAMS64E, RAMS64E): 32 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+112 Infos, 101 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:01 ; elapsed = 00:02:14 . Memory (MB): peak = 851.242 ; gain = 620.816
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr/project_1sccpu_fpga_30instr.runs/synth_1/RVSCCPUSOC_Top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file RVSCCPUSOC_Top_utilization_synth.rpt -pb RVSCCPUSOC_Top_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.084 . Memory (MB): peak = 851.242 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Mon May 25 08:11:47 2026...

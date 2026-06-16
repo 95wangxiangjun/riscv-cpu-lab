@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Mon May 25 08:19:31 2026
+# Process ID: 54556
+# Current directory: C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent40320 C:\Users\Lenovo\Desktop\54\03_sccpu_vivado\vivado_project_rebuild\project_1sccpu_fpga_30instr\project_1sccpu_fpga_30instr.xpr
+# Log file: C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr/vivado.log
+# Journal file: C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Lenovo/Desktop/54/03_sccpu_vivado/vivado_project_rebuild/project_1sccpu_fpga_30instr/project_1sccpu_fpga_30instr.xpr
+update_compile_order -fileset sources_1
+open_hw
